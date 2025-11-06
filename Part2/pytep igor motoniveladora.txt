@@ -1,0 +1,7 @@
+(pytep) igor@motoniveladora:~/UFMG/disciplinas/Redes/ns-3.46$ ./ns3 run "scratch/lab2-part2 --transport_prot=TcpCubic --nFlows=4 --dataRate=1Mbps --delay=20ms --errorRate=0.00001 --run=123456789"
+AvgGoodput_Dest1: 229053 bps
+AvgGoodput_Dest2: 194981 bps
+(pytep) igor@motoniveladora:~/UFMG/disciplinas/Redes/ns-3.46$ ./ns3 run "scratch/lab2-part2 --transport_prot=TcpNewReno --nFlows=4 --dataRate=1Mbps --delay=20ms --errorRate=0.00001 --run=123456789"
+AvgGoodput_Dest1: 277440 bps
+AvgGoodput_Dest2: 148168 bps
+

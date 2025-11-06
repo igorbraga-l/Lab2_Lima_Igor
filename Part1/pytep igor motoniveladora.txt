@@ -1,0 +1,15 @@
+(pytep) igor@motoniveladora:~/UFMG/disciplinas/Redes/ns-3.46$ ./ns3 run "scratch/lab2-part1 --transport_prot=TcpCubic --dataRate=10Mbps --delay=100ms --errorRate=0.00001 --nFlows=4"
+Flow 1 Goodput: 807697 bps (Received: 1918280 bytes)
+Flow 2 Goodput: 423032 bps (Received: 1004700 bytes)
+Flow 3 Goodput: 903756 bps (Received: 2146420 bytes)
+Flow 4 Goodput: 686585 bps (Received: 1630640 bytes)
+---
+Aggregate Goodput: 2.82107e+06 bps
+(pytep) igor@motoniveladora:~/UFMG/disciplinas/Redes/ns-3.46$ ./ns3 run "scratch/lab2-part1 --transport_prot=TcpNewReno --dataRate=10Mbps --delay=100ms --errorRate=0.00001 --nFlows=4"
+Flow 1 Goodput: 244800 bps (Received: 581400 bytes)
+Flow 2 Goodput: 257112 bps (Received: 610640 bytes)
+Flow 3 Goodput: 385095 bps (Received: 914600 bytes)
+Flow 4 Goodput: 219175 bps (Received: 520540 bytes)
+---
+Aggregate Goodput: 1.10618e+06 bps
+
